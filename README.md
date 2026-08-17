@@ -28,4 +28,4 @@ You can download it from "https://drive.google.com/file/d/1-7SunPp50mptNa8PkDipT
 </div>
 
 
-Our dataset will be fully released to the public on December 31, 2027.
+Our dataset will be fully released to the public on December 31, 2027. If you need early access, please reach out to us at louisyuxulu@gmail.com; we can share the data with you in advance once we have communicated and verified that data security protocols are met.
